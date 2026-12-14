@@ -1,7 +1,7 @@
 cffi==2.1.1
 cryptography==51.0.1
 enum34==1.1.10
-idna==3.21
+idna==3.22
 ipaddress==1.0.23
 kafka-python==3.0.13
 pyasn1==0.6.5
